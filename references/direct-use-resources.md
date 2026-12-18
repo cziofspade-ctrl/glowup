@@ -2,10 +2,20 @@
 
 本页收录适合 Glowup 在 SillyTavern 美化中直接调用、复制、下载、安装或改造的资源。目标不是“堆素材”，而是优先复用成熟资产，再把精力放到真正有创意的组合与交互上。
 
+## 素材手账 · 创意编程与程序化视觉艺术
+
+以下为作品检索入口。逐件确认能否复用，研究步骤见 [视觉侦察指南](research-playbook.md)。
+
+| 来源 | 适合寻找 | 检索起点 |
+| --- | --- | --- |
+| [Shadertoy](https://www.shadertoy.com/) | 玻璃折射、色散、纸面光影、流体与颗粒 | refraction、dispersion、paper grain |
+| [CodePen](https://codepen.io/) | 可拆的网页组件、实验排字、CSS 动画和 SVG 滤镜 | kinetic typography、ink bleed、displacement map |
+| [OpenProcessing](https://openprocessing.org/) | 生成艺术、手绘线条、粒子与交互绘画 | flow field、risograph、generative drawing |
+
 ## 使用原则
 
 1. 用户明确要求免费时，优先选无需会员、无需付费解锁核心资源的来源。
-2. 优先 inline SVG / 本地 SVG / NPM 包；避免把主题核心功能绑死在第三方远程 URL。
+2. 功能图标和前端依赖优先 inline SVG / 本地 SVG / NPM 包；避免把主题核心功能绑死在第三方远程 URL。
 3. 使用前检查单个资源的许可证，不因为网站整体“免费”就默认每个条目都相同。
 4. 静态图标优先 currentColor、保留 viewBox、由 CSS 控制尺寸。
 5. 动画 SVG 优先保留内部 CSS / SMIL 结构；需要主题适配时再抽成 CSS 变量。
